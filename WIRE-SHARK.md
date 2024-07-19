@@ -1,11 +1,10 @@
-WIRESHARK
+# WIRESHARK ( DAY - 1 )
+
 STEP-1
 *Wireshark is a pre-installed tool in kali linux. Open the wireshark, ckeck the intrenet connectivity and select the interface.  
 
 ![image](https://github.com/user-attachments/assets/e22636a5-f272-4960-8dde-b3e39ac8b4eb)
 
-STEP-2
-*In browser, test with a website. We have used testfire.net website, then opened the login page.
  
 STEP-2
 *In browser, test with a website. We have used testfire.net website, then opened the login page.
